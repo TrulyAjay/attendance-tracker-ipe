@@ -84,14 +84,14 @@ const TIMETABLE = {
     { subjectId:'ENGG_MATHS', time:'10:00–11:00', startH:10, endH:11,  batch:'all' },
     { subjectId:'EFC',        time:'11:00–12:00', startH:11, endH:12,  batch:'all' },
     { subjectId:'EG',         time:'14:00–15:00', startH:14, endH:15,  batch:'all' }, // EG Theory slot
-    { subjectId:'EG',         time:'16:00–17:00', startH:16, endH:17,  batch:'all' }, // EG Lab slot
+    { subjectId:'EG',         time:'15:00–18:00', startH:16, endH:17,  batch:'all' }, // EG Lab slot
   ],
   TUE: [
     { subjectId:'ENGG_PHY_LAB', time:'10:00–12:00', startH:10, endH:12, batch:'B1' },
     { subjectId:'EM_LAB',       time:'10:00–12:00', startH:10, endH:12, batch:'B2' },
     { subjectId:'IIT',          time:'12:00–13:00', startH:12, endH:13, batch:'all' },
     { subjectId:'ENGG_PHY',     time:'14:00–15:00', startH:14, endH:15, batch:'all' },
-    { subjectId:'MENTOR',       time:'16:00–18:00', startH:16, endH:18, batch:'all' },
+    { subjectId:'MENTOR',       time:'15:00–18:00', startH:16, endH:18, batch:'all' },
   ],
   WED: [
     { subjectId:'ENGG_MATHS', time:'10:00–11:00', startH:10, endH:11,  batch:'all' },
